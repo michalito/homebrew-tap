@@ -1,10 +1,10 @@
 {
   "linux": {
-    "version": "0.4.0",
-    "url": "https://github.com/michalito/homebrew-tap/releases/download/v0.4.0/llmer-0.4.0-x86_64-linux.tar.gz",
-    "sha256": "6bfdd773f7d19479d24fe9d2ee08c51a41dc99be5b943ac85c29fbbe495674b7",
-    "manifest": "llmer-release 1\nversion 0.4.0\nplatform linux-x86_64\nfile llmer-0.4.0-x86_64-linux.tar.gz\nsha256 6bfdd773f7d19479d24fe9d2ee08c51a41dc99be5b943ac85c29fbbe495674b7\n",
-    "signature": "6PwzLAwb1uoav4BfbUR6DBF76tXebzVHKeX+H/z0F6+YpxvOq8Nep5dKlATva6uyo/Ij0Ni9iaOuHwq/k+6bDQ==",
+    "version": "0.5.0",
+    "url": "https://github.com/michalito/homebrew-tap/releases/download/v0.5.0/llmer-0.5.0-x86_64-linux.tar.gz",
+    "sha256": "3565d1202699f2a5d9dfa2c787f51c7bc62fe46799787bea70e13d3f4d4a0c07",
+    "manifest": "llmer-release 1\nversion 0.5.0\nplatform linux-x86_64\nfile llmer-0.5.0-x86_64-linux.tar.gz\nsha256 3565d1202699f2a5d9dfa2c787f51c7bc62fe46799787bea70e13d3f4d4a0c07\n",
+    "signature": "KQGzy99PdSWdzoAP+I8t2Zg4ug7Wx+oInm7hyIdAuYdVOsDesovBzddgX/UEVqLwxVbPfMcHEdLYUsOGxuXhBQ==",
     "key": "616fc2909a98b931"
   }
 }
