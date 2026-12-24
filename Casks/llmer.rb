@@ -1,6 +1,6 @@
 cask "llmer" do
-  version "0.5.0"
-  sha256 "d3c0f7391323a8c4f2128e5dc7190bc2034da05e2fbb36e1e831c9bb2e746bf7"
+  version "0.6.0"
+  sha256 "ac160c3ec9651af5fddbddbee8639693e6900cd1809365bff89ec36d79552e3a"
 
   url "https://github.com/michalito/homebrew-tap/releases/download/v#{version}/llmer-#{version}.zip"
   name "llmer"
