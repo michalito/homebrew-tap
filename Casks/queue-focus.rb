@@ -1,6 +1,6 @@
 cask "queue-focus" do
-  version "0.7.2"
-  sha256 "bfdf716e0efc41d4a233bb87661b137604c460b54b51fbd49537be697addbb20"
+  version "0.7.4"
+  sha256 "c12a4b3e40fe33652390395b7b6b0d6eec7b77c3856ed4dd4d03c5f479911f7f"
 
   url "https://github.com/michalito/queue-focus/releases/download/v#{version}/QueueFocus-#{version}.dmg"
   name "Queue Focus"
